@@ -193,7 +193,7 @@
       <Version>3.3.1</Version>
     </PackageReference>
     <PackageReference Include="Microsoft.Bcl.AsyncInterfaces">
-      <Version>10.0.2</Version>
+      <Version>10.0.16</Version>
     </PackageReference>
     <PackageReference Include="Microsoft.CSharp">
       <Version>4.7.0</Version>
@@ -205,7 +205,7 @@
       <Version>4.6.1</Version>
     </PackageReference>
     <PackageReference Include="System.IO.Pipelines">
-      <Version>10.0.2</Version>
+      <Version>10.0.16</Version>
     </PackageReference>
     <PackageReference Include="System.Memory">
       <Version>4.6.3</Version>
@@ -217,7 +217,7 @@
       <Version>6.1.2</Version>
     </PackageReference>
     <PackageReference Include="System.Text.Json">
-      <Version>10.0.2</Version>
+      <Version>10.0.16</Version>
     </PackageReference>
     <PackageReference Include="System.Threading.Tasks.Extensions">
       <Version>4.6.3</Version>
@@ -230,14 +230,17 @@
     <ProjectReference Include="..\..\mojoportal\mojoPortal.Business.WebHelpers\mojoPortal.Business.WebHelpers.csproj">
       <Project>{4ead30ec-4f97-4f38-8530-1b7eddb8fc8e}</Project>
       <Name>mojoPortal.Business.WebHelpers</Name>
+      <Private>False</Private>
     </ProjectReference>
     <ProjectReference Include="..\..\mojoportal\mojoPortal.Business\mojoPortal.Business.csproj">
       <Project>{8582d51e-126b-4d64-b080-07ad8245b38f}</Project>
       <Name>mojoPortal.Business</Name>
+      <Private>False</Private>
     </ProjectReference>
     <ProjectReference Include="..\..\mojoportal\mojoPortal.Core\mojoPortal.Core.csproj">
       <Project>{fea72210-0415-4133-bdf9-8877683ba832}</Project>
       <Name>mojoPortal.Core</Name>
+      <Private>False</Private>
     </ProjectReference>
   </ItemGroup>
   <Choose>
